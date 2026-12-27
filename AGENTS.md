@@ -10,7 +10,11 @@ What this repository is and how it is laid out: [README.md](README.md).
 ## Commands
 
 <!-- commands: platform-ci-workflows scripts/repo_standard.py -->
-How to build and test is in the README; CI is in `.github/workflows/`.
+The repository's own CI jobs run:
+
+```bash
+bash scripts/check-starter.sh
+```
 
 The file layout, script names and formatters follow the shared
 [repository standard](https://github.com/bookchaowalit/platform-ci-workflows/blob/main/standard/README.md).
